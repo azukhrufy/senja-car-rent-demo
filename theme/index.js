@@ -51,6 +51,12 @@ const colors = {
   periwinkle: '#6E8CBE',
   sky: '#7CC6E8',
 
+  // --- latar lembut kedua: LAVENDER (dari poster "FIND US — OUR LOCATION") ---
+  // Diekstrak langsung: #D8D8EA mendominasi 57,2% area poster.
+  lavender: '#D8D8EA',
+  lavenderSoft: '#E6E3F1',
+  pink: '#FCC0CC',       // pink lembut dari poster harga (31,7% area)
+
   // --- status ---
   success: '#1F7A4D',
 };

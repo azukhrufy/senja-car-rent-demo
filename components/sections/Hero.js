@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <Box
       id="beranda"
-      bg="deep"
+      bg="lavender"
       pt={{ base: '112px', md: '140px' }}
       pb={{ base: '64px', md: '88px' }}
       position="relative"
@@ -28,14 +28,15 @@ export default function Hero() {
               alignItems="center"
               gap={2.5}
               border="1px solid"
-              borderColor="rgba(217,184,121,0.34)"
+              borderColor="rgba(190,30,80,0.28)"
+              bg="rgba(255,255,255,0.55)"
               borderRadius="full"
               px={4}
               py={1.5}
               mb={8}
             >
-              <Box w="6px" h="6px" borderRadius="full" bg="brandSoft" />
-              <Text fontSize="2xs" fontWeight={600} letterSpacing="0.12em" textTransform="uppercase" color="brandSoft">
+              <Box w="6px" h="6px" borderRadius="full" bg="brand" />
+              <Text fontSize="2xs" fontWeight={700} letterSpacing="0.12em" textTransform="uppercase" color="brand">
                 Rental Mobil Bandung · {SITE.jamOperasional.teks}
               </Text>
             </Box>
@@ -46,12 +47,12 @@ export default function Hero() {
               fontWeight={800}
               letterSpacing="-0.035em"
               lineHeight="1.06"
-              color="white"
+              color="ink"
             >
               Perjalanan Nyaman Dimulai dari Kendaraan yang Tepat.
             </Heading>
 
-            <Text mt={7} fontSize={{ base: 'md', md: 'xl' }} lineHeight="1.7" color="brandSoft" maxW="500px">
+            <Text mt={7} fontSize={{ base: 'md', md: 'xl' }} lineHeight="1.7" color="slate" maxW="500px">
               {SITE.nama} menyediakan layanan rental mobil di Bandung untuk kebutuhan
               liburan, perjalanan bisnis, maupun keluarga — dengan proses yang cepat
               dan tanpa persyaratan yang memberatkan.
@@ -72,9 +73,9 @@ export default function Hero() {
                 href="#armada"
                 size="lg"
                 variant="outline"
-                borderColor="rgba(255,255,255,0.28)"
-                color="white"
-                _hover={{ bg: 'rgba(255,255,255,0.08)', borderColor: 'rgba(255,255,255,0.5)' }}
+                borderColor="rgba(30,17,25,0.22)"
+                color="ink"
+                _hover={{ bg: 'rgba(255,255,255,0.6)', borderColor: 'rgba(30,17,25,0.45)' }}
               >
                 Lihat Armada
               </Button>
@@ -87,7 +88,7 @@ export default function Hero() {
               borderRadius="xl"
               overflow="hidden"
               border="1px solid"
-              borderColor="rgba(217,184,121,0.22)"
+              borderColor="rgba(190,30,80,0.16)"
             >
               <Image
                 src="/images/hero.jpg"
@@ -108,10 +109,10 @@ export default function Hero() {
                 { angka: '4', label: 'Titik penjemputan' },
               ].map((s) => (
                 <Box key={s.label} borderLeft="2px solid" borderColor="brand" pl={4}>
-                  <Text fontSize="xl" fontWeight={800} color="white" letterSpacing="-0.02em">
+                  <Text fontSize="xl" fontWeight={800} color="ink" letterSpacing="-0.02em">
                     {s.angka}
                   </Text>
-                  <Text fontSize="2xs" color="brandSoft" mt={0.5}>{s.label}</Text>
+                  <Text fontSize="2xs" color="slate" mt={0.5}>{s.label}</Text>
                 </Box>
               ))}
             </SimpleGrid>
