@@ -59,7 +59,7 @@ const ART = {
 </svg>`,
 };
 
-export default function VehicleArt({ jenis = 'citycar', warna = '#8A6A4F', ...props }) {
+export default function VehicleArt({ jenis = 'citycar', warna = 'brand', ...props }) {
   const svg = ART[jenis] || ART.citycar;
   return (
     <div

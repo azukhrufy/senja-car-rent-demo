@@ -3,7 +3,7 @@ import { Box, Heading, Text, Flex, Badge } from '@chakra-ui/react';
 /** Penanda status data — jujur soal tingkat kepastian informasi. */
 export function StatusPill({ status }) {
   const peta = {
-    terverifikasi: { label: 'Terverifikasi', bg: 'goldPale', color: '#7A5A18' },
+    terverifikasi: { label: 'Terverifikasi', bg: 'brandPale', color: '#7A5A18' },
     riset: { label: 'Perlu konfirmasi', bg: '#FBF0E2', color: '#8A5A1E' },
     placeholder: { label: 'Belum tersedia', bg: '#F0EDEA', color: 'slate' },
     demo: { label: 'Data demo', bg: '#EEF1F5', color: '#3E5068' },
@@ -24,7 +24,7 @@ export function Eyebrow({ children, light = false }) {
       fontWeight={700}
       letterSpacing="0.16em"
       textTransform="uppercase"
-      color={light ? 'goldSoft' : 'gold'}
+      color={light ? 'brandSoft' : 'brand'}
       mb={4}
     >
       {children}
@@ -60,7 +60,7 @@ export function SectionHead({ eyebrow, title, desc, light = false, align = 'left
       {eyebrow && <Eyebrow light={light}>{eyebrow}</Eyebrow>}
       <SectionTitle light={light}>{title}</SectionTitle>
       {desc && (
-        <Text mt={5} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.75" color={light ? 'goldSoft' : 'slate'}>
+        <Text mt={5} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.75" color={light ? 'brandSoft' : 'slate'}>
           {desc}
         </Text>
       )}
@@ -72,7 +72,7 @@ export function SectionHead({ eyebrow, title, desc, light = false, align = 'left
 export function Row({ label, value, light = false }) {
   return (
     <Flex justify="space-between" align="baseline" py={2.5} borderBottom="1px solid" borderColor={light ? 'rgba(255,255,255,.12)' : 'line'}>
-      <Text fontSize="sm" color={light ? 'goldSoft' : 'mute'}>{label}</Text>
+      <Text fontSize="sm" color={light ? 'brandSoft' : 'mute'}>{label}</Text>
       <Text fontSize="sm" fontWeight={600} color={light ? 'white' : 'ink'} textAlign="right">{value}</Text>
     </Flex>
   );

@@ -57,12 +57,12 @@ export default function WhyChooseUs() {
                 w="48px"
                 h="48px"
                 borderRadius="md"
-                bg="goldPale"
+                bg="brandPale"
                 display="flex"
                 alignItems="center"
                 justifyContent="center"
               >
-                <Icon as={a.ikon} color="gold" size="20px" />
+                <Icon as={a.ikon} color="brand" size="20px" />
               </Box>
               <Box>
                 <Heading as="h3" fontSize="lg" fontWeight={700} letterSpacing="-0.02em" color="ink">

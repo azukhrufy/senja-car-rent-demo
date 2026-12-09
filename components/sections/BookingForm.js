@@ -122,8 +122,8 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             w="100%"
           >
             {terkirim && (
-              <Alert status="info" borderRadius="md" mb={7} bg="goldPale" color="ink">
-                <AlertIcon color="gold" />
+              <Alert status="info" borderRadius="md" mb={7} bg="brandPale" color="ink">
+                <AlertIcon color="brand" />
                 <Text fontSize="sm">
                   Permintaan Anda sudah disiapkan di WhatsApp. Jika jendela tidak terbuka
                   otomatis, periksa tab baru pada peramban Anda.
@@ -135,14 +135,14 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
               <Flex
                 align="center"
                 gap={3}
-                bg="goldPale"
+                bg="brandPale"
                 border="1px solid"
-                borderColor="goldSoft"
+                borderColor="brandSoft"
                 borderRadius="md"
                 p={4}
                 mb={7}
               >
-                <Icon as={FaCarSide} color="gold" />
+                <Icon as={FaCarSide} color="brand" />
                 <Box flex="1">
                   <Text fontSize="2xs" color="slate" textTransform="uppercase" letterSpacing="0.1em">
                     Kendaraan terpilih dari katalog
@@ -160,7 +160,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   name="nama" value={form.nama} onChange={ubah} onBlur={blur}
                   placeholder="Nama Anda" size="lg" bg="canvas" borderColor="line"
                   _hover={{ borderColor: 'slate' }}
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
                 <FormErrorMessage>{error.nama}</FormErrorMessage>
               </FormControl>
@@ -171,7 +171,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   name="wa" value={form.wa} onChange={ubah} onBlur={blur}
                   placeholder="08xxxxxxxxxx" type="tel" size="lg" bg="canvas" borderColor="line"
                   _hover={{ borderColor: 'slate' }}
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
                 <FormErrorMessage>{error.wa}</FormErrorMessage>
               </FormControl>
@@ -181,7 +181,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Select
                   name="kendaraan" value={form.kendaraan} onChange={ubah} onBlur={blur}
                   placeholder="Pilih kendaraan" size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 >
                   {ARMADA.map((m) => <option key={m.id} value={m.nama}>{m.nama}</option>)}
                 </Select>
@@ -193,7 +193,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Select
                   name="paket" value={form.paket} onChange={ubah}
                   size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 >
                   {PAKET_SEWA.map((p) => <option key={p} value={p}>{p}</option>)}
                 </Select>
@@ -204,7 +204,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Input
                   name="mulai" type="date" value={form.mulai} onChange={ubah} onBlur={blur}
                   min={hariIni} size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
                 <FormErrorMessage>{error.mulai}</FormErrorMessage>
               </FormControl>
@@ -214,7 +214,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Input
                   name="selesai" type="date" value={form.selesai} onChange={ubah} onBlur={blur}
                   min={form.mulai || hariIni} size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
                 <FormErrorMessage>{error.selesai}</FormErrorMessage>
               </FormControl>
@@ -224,7 +224,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Select
                   name="lokasi" value={form.lokasi} onChange={ubah}
                   size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 >
                   {LOKASI.map((l) => <option key={l.nama} value={l.nama}>{l.nama}</option>)}
                   <option value="Lokasi lain (konfirmasi ke admin)">Lokasi lain (konfirmasi ke admin)</option>
@@ -237,7 +237,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   name="catatan" value={form.catatan} onChange={ubah}
                   placeholder="Contoh: perjalanan ke Lembang, berangkat pagi"
                   rows={1} size="lg" bg="canvas" borderColor="line"
-                  _focus={{ borderColor: 'gold', boxShadow: '0 0 0 3px rgba(176,128,47,0.15)' }}
+                  _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
               </FormControl>
             </SimpleGrid>
@@ -277,7 +277,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             w="100%"
           >
             <Flex align="center" gap={2.5} mb={6}>
-              <Icon as={FaCalendarAlt} color="goldSoft" />
+              <Icon as={FaCalendarAlt} color="brandSoft" />
               <Text fontSize="sm" fontWeight={700} color="white" letterSpacing="-0.01em">
                 Ringkasan Permintaan
               </Text>
@@ -294,7 +294,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   borderColor="rgba(255,255,255,0.1)"
                   gap={4}
                 >
-                  <Text fontSize="sm" color="goldSoft" flexShrink={0}>{r.label}</Text>
+                  <Text fontSize="sm" color="brandSoft" flexShrink={0}>{r.label}</Text>
                   <Text fontSize="sm" fontWeight={600} color="white" textAlign="right" noOfLines={2}>
                     {r.nilai}
                   </Text>
@@ -303,7 +303,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             </Box>
 
             <Box mt={7} bg="rgba(255,255,255,0.05)" borderRadius="md" p={5}>
-              <Text fontSize="2xs" color="goldSoft" textTransform="uppercase" letterSpacing="0.1em">
+              <Text fontSize="2xs" color="brandSoft" textTransform="uppercase" letterSpacing="0.1em">
                 Estimasi
               </Text>
               <Text fontSize="sm" color="white" mt={2} lineHeight="1.7">
@@ -314,10 +314,10 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             </Box>
 
             <Flex mt={5} gap={2} align="flex-start">
-              <Badge bg="rgba(255,255,255,0.12)" color="goldSoft" fontSize="3xs" flexShrink={0}>
+              <Badge bg="rgba(255,255,255,0.12)" color="brandSoft" fontSize="3xs" flexShrink={0}>
                 Inquiry
               </Badge>
-              <Text fontSize="2xs" color="goldSoft" lineHeight="1.7">
+              <Text fontSize="2xs" color="brandSoft" lineHeight="1.7">
                 Belum ada pembayaran atau penguncian unit pada tahap ini.
               </Text>
             </Flex>

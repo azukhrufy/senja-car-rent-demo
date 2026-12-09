@@ -43,7 +43,7 @@ export default function Pricing() {
                   position="absolute"
                   top={-3}
                   left={8}
-                  bg="gold"
+                  bg="brand"
                   color="white"
                   fontSize="3xs"
                   fontWeight={700}
@@ -62,7 +62,7 @@ export default function Pricing() {
                 fontWeight={700}
                 letterSpacing="0.14em"
                 textTransform="uppercase"
-                color={p.unggulan ? 'goldSoft' : 'gold'}
+                color={p.unggulan ? 'brandSoft' : 'brand'}
               >
                 {p.nama}
               </Text>
@@ -78,15 +78,15 @@ export default function Pricing() {
               >
                 {p.harga}
               </Heading>
-              <Text fontSize="sm" color={p.unggulan ? 'goldSoft' : 'mute'} mt={1.5}>
+              <Text fontSize="sm" color={p.unggulan ? 'brandSoft' : 'mute'} mt={1.5}>
                 {p.satuan}
               </Text>
 
               <Stack spacing={3} mt={8} mb={8} flex="1">
                 {p.detail.map((d) => (
                   <Flex key={d} align="flex-start" gap={2.5}>
-                    <Icon as={FaCheck} color={p.unggulan ? 'goldSoft' : 'success'} size="13px" mt="4px" />
-                    <Text fontSize="sm" lineHeight="1.6" color={p.unggulan ? 'goldSoft' : 'slate'}>
+                    <Icon as={FaCheck} color={p.unggulan ? 'brandSoft' : 'success'} size="13px" mt="4px" />
+                    <Text fontSize="sm" lineHeight="1.6" color={p.unggulan ? 'brandSoft' : 'slate'}>
                       {d}
                     </Text>
                   </Flex>
@@ -94,7 +94,7 @@ export default function Pricing() {
               </Stack>
 
               <Box bg={p.unggulan ? 'rgba(255,255,255,0.07)' : 'soft'} borderRadius="md" p={4} mb={6}>
-                <Text fontSize="2xs" lineHeight="1.7" color={p.unggulan ? 'goldSoft' : 'mute'}>
+                <Text fontSize="2xs" lineHeight="1.7" color={p.unggulan ? 'brandSoft' : 'mute'}>
                   {p.catatan}
                 </Text>
               </Box>

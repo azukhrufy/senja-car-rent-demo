@@ -9,7 +9,7 @@ export default function Trust() {
         <SimpleGrid columns={{ base: 2, md: 4 }} spacing={{ base: 6, md: 10 }}>
           {KEYAKINAN.map((k) => (
             <Flex key={k.judul} gap={3.5} align="flex-start">
-              <Icon as={FaCheckCircle} color="gold" mt="3px" flexShrink={0} />
+              <Icon as={FaCheckCircle} color="brand" mt="3px" flexShrink={0} />
               <Box>
                 <Text fontWeight={700} fontSize="sm" color="ink" letterSpacing="-0.01em">
                   {k.judul}

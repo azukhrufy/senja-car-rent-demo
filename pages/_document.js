@@ -52,7 +52,7 @@ export default function Document() {
         <meta name="author" content={SITE.namaLegal} />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={SITE.url.alamat} />
-        <meta name="theme-color" content="#221C18" />
+        <meta name="theme-color" content='deep' />
 
         {/* Open Graph */}
         <meta property="og:type" content="website" />
@@ -95,7 +95,7 @@ export default function Document() {
           href="#konten-utama"
           style={{
             position: 'absolute', left: '-9999px', zIndex: 999,
-            background: '#221C18', color: '#fff', padding: '12px 20px',
+            background: 'deep', color: '#fff', padding: '12px 20px',
           }}
           onFocus={(e) => { e.target.style.left = '12px'; e.target.style.top = '12px'; }}
           onBlur={(e) => { e.target.style.left = '-9999px'; }}

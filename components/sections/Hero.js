@@ -34,8 +34,8 @@ export default function Hero() {
               py={1.5}
               mb={8}
             >
-              <Box w="6px" h="6px" borderRadius="full" bg="goldSoft" />
-              <Text fontSize="2xs" fontWeight={600} letterSpacing="0.12em" textTransform="uppercase" color="goldSoft">
+              <Box w="6px" h="6px" borderRadius="full" bg="brandSoft" />
+              <Text fontSize="2xs" fontWeight={600} letterSpacing="0.12em" textTransform="uppercase" color="brandSoft">
                 Rental Mobil Bandung · {SITE.jamOperasional.teks}
               </Text>
             </Box>
@@ -51,7 +51,7 @@ export default function Hero() {
               Perjalanan Nyaman Dimulai dari Kendaraan yang Tepat.
             </Heading>
 
-            <Text mt={7} fontSize={{ base: 'md', md: 'xl' }} lineHeight="1.7" color="goldSoft" maxW="500px">
+            <Text mt={7} fontSize={{ base: 'md', md: 'xl' }} lineHeight="1.7" color="brandSoft" maxW="500px">
               {SITE.nama} menyediakan layanan rental mobil di Bandung untuk kebutuhan
               liburan, perjalanan bisnis, maupun keluarga — dengan proses yang cepat
               dan tanpa persyaratan yang memberatkan.
@@ -107,11 +107,11 @@ export default function Hero() {
                 { angka: `${SITE.google.jumlahUlasan}+`, label: 'Ulasan pelanggan' },
                 { angka: '4', label: 'Titik penjemputan' },
               ].map((s) => (
-                <Box key={s.label} borderLeft="2px solid" borderColor="gold" pl={4}>
+                <Box key={s.label} borderLeft="2px solid" borderColor="brand" pl={4}>
                   <Text fontSize="xl" fontWeight={800} color="white" letterSpacing="-0.02em">
                     {s.angka}
                   </Text>
-                  <Text fontSize="2xs" color="goldSoft" mt={0.5}>{s.label}</Text>
+                  <Text fontSize="2xs" color="brandSoft" mt={0.5}>{s.label}</Text>
                 </Box>
               ))}
             </SimpleGrid>

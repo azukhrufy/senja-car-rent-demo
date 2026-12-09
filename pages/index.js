@@ -37,7 +37,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <meta name="theme-color" content="#221C18" />
+        <meta name="theme-color" content='deep' />
       </Head>
 
       <Navbar />

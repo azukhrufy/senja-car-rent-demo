@@ -25,9 +25,9 @@ export default function Requirements() {
           />
         </Box>
 
-        <Box bg="goldPale" border="1px solid" borderColor="goldSoft" borderRadius="xl" p={7} mb={10}>
+        <Box bg="brandPale" border="1px solid" borderColor="brandSoft" borderRadius="xl" p={7} mb={10}>
           <Flex gap={3.5} align="flex-start">
-            <Icon as={FaInfoCircle} color="gold" mt="3px" flexShrink={0} />
+            <Icon as={FaInfoCircle} color="brand" mt="3px" flexShrink={0} />
             <Box>
               <Text fontSize="sm" fontWeight={700} color="ink" mb={2}>
                 Bagian ini belum sepenuhnya dikonfirmasi
@@ -66,7 +66,7 @@ export default function Requirements() {
                       justifyContent="center"
                       flexShrink={0}
                     >
-                      <Icon as={k.ikon} color="gold" size="17px" />
+                      <Icon as={k.ikon} color="brand" size="17px" />
                     </Box>
                     <Box flex="1">
                       <Text fontWeight={700} color="ink" fontSize="md">{data.judul}</Text>

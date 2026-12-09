@@ -111,7 +111,7 @@ export default function Navbar() {
                   color="ink"
                   borderBottom="1px solid"
                   borderColor="line"
-                  _hover={{ textDecoration: 'none', color: 'gold' }}
+                  _hover={{ textDecoration: 'none', color: 'brand' }}
                 >
                   {t.label}
                 </Link>

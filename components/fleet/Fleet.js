@@ -74,7 +74,7 @@ export default function Fleet({ terpilih, onPilih }) {
                 bg="surface"
                 borderRadius="xl"
                 border="1px solid"
-                borderColor={dipilih ? 'gold' : 'line'}
+                borderColor={dipilih ? 'brand' : 'line'}
                 overflow="hidden"
                 transition="all .22s ease"
                 position="relative"
@@ -86,7 +86,7 @@ export default function Fleet({ terpilih, onPilih }) {
                     top={4}
                     right={4}
                     bg="deep"
-                    color="goldSoft"
+                    color="brandSoft"
                     fontSize="3xs"
                     px={2.5}
                     py={1}
@@ -112,7 +112,7 @@ export default function Fleet({ terpilih, onPilih }) {
                 </Box>
 
                 <Box p={7}>
-                  <Text fontSize="2xs" fontWeight={700} letterSpacing="0.12em" textTransform="uppercase" color="gold">
+                  <Text fontSize="2xs" fontWeight={700} letterSpacing="0.12em" textTransform="uppercase" color="brand">
                     {m.kategori}
                   </Text>
                   <Heading as="h3" fontSize="xl" fontWeight={700} letterSpacing="-0.02em" color="ink" mt={2}>
@@ -187,7 +187,7 @@ export default function Fleet({ terpilih, onPilih }) {
           </ModalHeader>
           <ModalCloseButton />
           <ModalBody pb={8}>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.12em" textTransform="uppercase" color="gold">
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.12em" textTransform="uppercase" color="brand">
               {detail?.kategori}
             </Text>
             <Heading as="h3" fontSize="2xl" fontWeight={700} letterSpacing="-0.02em" mt={2}>

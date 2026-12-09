@@ -39,12 +39,12 @@ export default function PickupLocations() {
                   w="44px"
                   h="44px"
                   borderRadius="md"
-                  bg="goldPale"
+                  bg="brandPale"
                   display="flex"
                   alignItems="center"
                   justifyContent="center"
                 >
-                  <Icon as={FaMapMarkerAlt} color="gold" size="18px" />
+                  <Icon as={FaMapMarkerAlt} color="brand" size="18px" />
                 </Box>
                 <Text fontSize="2xs" fontWeight={700} color="mute" letterSpacing="0.12em">
                   {String(i + 1).padStart(2, '0')}

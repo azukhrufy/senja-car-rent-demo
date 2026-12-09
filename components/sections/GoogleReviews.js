@@ -41,7 +41,7 @@ export default function GoogleReviews() {
               </Text>
               <Flex justify="center" gap={1} mt={2}>
                 {Array.from({ length: 5 }).map((_, i) => (
-                  <Icon key={i} as={FaStar} color="gold" size="18px" />
+                  <Icon key={i} as={FaStar} color="brand" size="18px" />
                 ))}
               </Flex>
               <Text fontSize="sm" color="mute" mt={2.5}>

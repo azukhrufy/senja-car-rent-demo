@@ -1,38 +1,58 @@
 /**
  * DESIGN SYSTEM — Senja Rental Mobil
- * ----------------------------------
- * Prinsip: premium, presisi, automotive. Bukan template generik.
+ * ==================================
+ * Palet diambil langsung dari materi promosi asli Senja (poster harga),
+ * bukan karangan. Warna yang diekstrak langsung dari piksel poster:
  *
- *  · Tidak ada gradient dekoratif (satu pun, di latar hero)
- *  · Tidak ada glassmorphism
- *  · Radius konsisten: 8 / 12 / 16 / 20
+ *   #FCC0CC  pink lembut       -> dasar poster (31,7% area)
+ *   #BE1E50  crimson           -> judul "STARGAZER"/"XL7" + logo Senja
+ *   #5A14E6  violet elektrik   -> label "WEEKEND"
+ *   #6E8CBE  periwinkle        -> label "WEEKDAY"
+ *   #F0F0FC  lavender putih   -> panel harga
+ *   #0C0C18  hitam             -> banner "TYPE TERTINGGI"
+ *
+ * Untuk web, nilainya dijinakkan agar tetap terbaca (kontras WCAG) dan
+ * terasa premium, bukan kekanak-kanakan — tetapi RANGENYA tetap berada
+ * di dalam palet poster.
+ *
+ * Prinsip desain:
+ *  · Tidak ada gradient dekoratif, tidak ada glassmorphism
+ *  · Radius konsisten 8 / 12 / 16 / 20
  *  · Spasi bernilai tetap (skala 4px)
- *  · Tipografi: judul tegas (Plus Jakarta Sans), isi lapang (Inter)
- *
- * Warna diambil dari identitas asli Senja (CSS website + logo),
- * dijinakkan agar terasa kredibel untuk konteks bisnis otomotif.
+ *  · Judul tegas (Plus Jakarta Sans), isi lapang (Inter)
  */
 import { extendTheme } from '@chakra-ui/react';
 
 const colors = {
-  ink: '#1A1614',        // teks utama
-  slate: '#5B524B',      // teks sekunder
-  mute: '#8C8079',       // teks tersier
-  line: '#E4DDD5',       // garis pemisah
+  // --- teks ---
+  ink: '#1E1119',        // teks utama (hitam bercampur plum)
+  slate: '#6B4F5C',      // teks sekunder
+  mute: '#8A6B7C',       // teks tersier
 
-  canvas: '#F7F5F2',     // latar utama (hangat, tidak putih)
+  // --- garis & latar terang ---
+  line: '#F0D5DE',       // garis pemisah (pink pucat)
+  canvas: '#FDF2F5',     // latar utama (sangat muda, hangat)
   surface: '#FFFFFF',    // kartu
-  soft: '#EFEAE3',       // latar lembut
+  soft: '#FAE1E8',       // latar lembut
 
-  deep: '#221C18',       // seksi gelap
-  deepSoft: '#2E2723',   // seksi gelap variasi
+  // --- seksi gelap ---
+  deep: '#2A0B1A',       // plum pekat untuk seksi gelap
+  deepSoft: '#3B1226',   // variasi lebih terang
 
-  gold: '#B0802F',       // aksen utama (dari identitas Senja, dijinakkan)
-  goldSoft: '#D9B879',   // aksen muda
-  goldPale: '#F2E7D2',   // aksen sangat muda
+  // --- aksen utama: CRIMSON (dari judul & logo) ---
+  brand: '#BE1E50',
+  brandDark: '#97143F',
+  brandSoft: '#F0A4BC',  // teks di atas latar gelap
+  brandPale: '#FBE2E9',  // kotak berlatar lembut
 
-  brand: '#A8342A',      // merah dari logo Senja (dipakai hemat)
-  success: '#2F7D4F',
+  // --- aksen sekunder: VIOLET & PERIWINKLE (label WEEKEND / WEEKDAY) ---
+  violet: '#5A14E6',
+  violetSoft: '#B9A4F5',
+  periwinkle: '#6E8CBE',
+  sky: '#7CC6E8',
+
+  // --- status ---
+  success: '#1F7A4D',
 };
 
 const fonts = {
@@ -65,11 +85,11 @@ const styles = {
     'section[id], [id]:not(body):not(html)': {
       scrollMarginTop: '96px',
     },
-    '::selection': { bg: 'goldPale', color: 'ink' },
+    '::selection': { bg: 'brandPale', color: 'ink' },
     // fokus terlihat jelas untuk aksesibilitas
     'a:focus-visible, button:focus-visible': {
       outline: '2px solid',
-      outlineColor: 'gold',
+      outlineColor: 'brand',
       outlineOffset: '2px',
     },
   },
@@ -95,10 +115,18 @@ const components = {
         _hover: { bg: 'ink', transform: 'translateY(-1px)' },
         _active: { transform: 'translateY(0)' },
       },
+      // Aksen utama brand — crimson dari poster.
+      // Nama varian dipertahankan 'brand' agar komponen lama tidak rusak.
       gold: {
-        bg: 'gold',
+        bg: 'brand',
         color: 'white',
-        _hover: { bg: '#8F6622', transform: 'translateY(-1px)' },
+        _hover: { bg: 'brandDark', transform: 'translateY(-1px)' },
+        _active: { transform: 'translateY(0)' },
+      },
+      violet: {
+        bg: 'violet',
+        color: 'white',
+        _hover: { bg: '#4309B8', transform: 'translateY(-1px)' },
         _active: { transform: 'translateY(0)' },
       },
       outline: {

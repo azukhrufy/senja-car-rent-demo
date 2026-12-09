@@ -29,10 +29,10 @@ export default function Footer() {
               loading="lazy"
               decoding="async"
             />
-            <Text fontWeight={600} fontSize="sm" color="goldSoft">
+            <Text fontWeight={600} fontSize="sm" color="brandSoft">
               {SITE.namaLegal}
             </Text>
-            <Text mt={3} fontSize="sm" color="goldSoft" opacity={0.85} lineHeight="1.8">
+            <Text mt={3} fontSize="sm" color="brandSoft" opacity={0.85} lineHeight="1.8">
               {SITE.tagline}. Layanan rental mobil di Bandung untuk kebutuhan liburan,
               bisnis, dan keluarga.
             </Text>
@@ -40,7 +40,7 @@ export default function Footer() {
 
           {/* Kontak */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="goldSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
               Kontak
             </Text>
             <Stack spacing={4}>
@@ -53,7 +53,7 @@ export default function Footer() {
                 gap={3}
                 _hover={{ textDecoration: 'none', opacity: 0.8 }}
               >
-                <Icon as={FaWhatsapp} color="goldSoft" />
+                <Icon as={FaWhatsapp} color="brandSoft" />
                 <Text fontSize="sm">{SITE.whatsapp.tampil}</Text>
               </Link>
               <Link
@@ -65,15 +65,15 @@ export default function Footer() {
                 gap={3}
                 _hover={{ textDecoration: 'none', opacity: 0.8 }}
               >
-                <Icon as={FaInstagram} color="goldSoft" />
+                <Icon as={FaInstagram} color="brandSoft" />
                 <Text fontSize="sm">{SITE.instagram.handle}</Text>
               </Link>
               <Flex align="flex-start" gap={3}>
-                <Icon as={FaMapMarkerAlt} color="goldSoft" mt="3px" />
+                <Icon as={FaMapMarkerAlt} color="brandSoft" mt="3px" />
                 <Text fontSize="sm" opacity={0.85} lineHeight="1.7">{SITE.alamat.teks}</Text>
               </Flex>
               <Flex align="center" gap={3}>
-                <Icon as={FaClock} color="goldSoft" />
+                <Icon as={FaClock} color="brandSoft" />
                 <Text fontSize="sm" opacity={0.85}>{SITE.jamOperasional.teks}</Text>
               </Flex>
             </Stack>
@@ -81,7 +81,7 @@ export default function Footer() {
 
           {/* Navigasi */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="goldSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
               Navigasi
             </Text>
             <Stack spacing={3}>
@@ -91,7 +91,7 @@ export default function Footer() {
                   href={t.h}
                   fontSize="sm"
                   opacity={0.8}
-                  _hover={{ color: 'goldSoft', opacity: 1, textDecoration: 'none' }}
+                  _hover={{ color: 'brandSoft', opacity: 1, textDecoration: 'none' }}
                 >
                   {t.l}
                 </Link>
@@ -101,7 +101,7 @@ export default function Footer() {
 
           {/* Lokasi */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="goldSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
               Titik Penjemputan
             </Text>
             <Stack spacing={3}>

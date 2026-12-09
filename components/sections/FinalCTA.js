@@ -26,7 +26,7 @@ export default function FinalCTA() {
             >
               Amankan kendaraan Anda untuk perjalanan berikutnya.
             </Heading>
-            <Text mt={6} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.8" color="goldSoft">
+            <Text mt={6} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.8" color="brandSoft">
               Tim rental mobil Bandung kami siap membantu. Hubungi admin melalui WhatsApp untuk
               mengetahui ketersediaan unit dan mendapatkan penawaran sewa mobil terbaik.
             </Text>
