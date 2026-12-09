@@ -6,7 +6,7 @@ import { waLink, rupiah, tanggalPanjang, hitungHari } from '@/lib/format';
 
 export default function FinalCTA() {
   return (
-    <Box py={{ base: 20, md: 28 }} bg="deep" position="relative" overflow="hidden">
+    <Box py={{ base: 20, md: 28 }} bg="lavender" position="relative" overflow="hidden">
       <Container maxW="1240px">
         <Flex
           direction={{ base: 'column', lg: 'row' }}
@@ -15,18 +15,18 @@ export default function FinalCTA() {
           gap={10}
         >
           <Box maxW="620px">
-            <Eyebrow light>Siap Berangkat?</Eyebrow>
+            <Eyebrow>Siap Berangkat?</Eyebrow>
             <Heading
               as="h2"
               fontSize={{ base: '2rem', md: '2.75rem' }}
               fontWeight={800}
               letterSpacing="-0.035em"
               lineHeight="1.1"
-              color="white"
+              color="ink"
             >
               Amankan kendaraan Anda untuk perjalanan berikutnya.
             </Heading>
-            <Text mt={6} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.8" color="brandSoft">
+            <Text mt={6} fontSize={{ base: 'md', md: 'lg' }} lineHeight="1.8" color="slate">
               Tim rental mobil Bandung kami siap membantu. Hubungi admin melalui WhatsApp untuk
               mengetahui ketersediaan unit dan mendapatkan penawaran sewa mobil terbaik.
             </Text>
@@ -51,10 +51,10 @@ export default function FinalCTA() {
               href="#booking"
               size="lg"
               variant="outline"
-              borderColor="rgba(255,255,255,0.28)"
-              color="white"
+              borderColor="rgba(30,17,25,0.22)"
+              color="ink"
               px={10}
-              _hover={{ bg: 'rgba(255,255,255,0.08)' }}
+              _hover={{ bg: 'rgba(255,255,255,0.6)', borderColor: 'rgba(30,17,25,0.45)' }}
             >
               Isi Form Permintaan
             </Button>

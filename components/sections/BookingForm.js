@@ -100,11 +100,10 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
   const lihatError = (n) => sentuh[n] && error[n];
 
   return (
-    <Box id="booking" py={{ base: 20, md: 28 }} bg="deep">
+    <Box id="booking" py={{ base: 20, md: 28 }} bg="soft">
       <Container maxW="1240px">
         <Box mb={12}>
           <SectionHead
-            light
             eyebrow="Form Permintaan Sewa"
             title="Ajukan permintaan sewa Anda"
             desc="Isi data di bawah, lalu sistem akan menyusun pesan WhatsApp untuk Anda. Setelah itu admin kami akan mengonfirmasi ketersediaan dan harga finalnya."
@@ -267,9 +266,9 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
 
           <Box
             flex="1"
-            bg="deepSoft"
+            bg="surface"
             border="1px solid"
-            borderColor="rgba(255,255,255,0.1)"
+            borderColor="line"
             borderRadius="xl"
             p={8}
             position="sticky"
@@ -277,8 +276,8 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             w="100%"
           >
             <Flex align="center" gap={2.5} mb={6}>
-              <Icon as={FaCalendarAlt} color="brandSoft" />
-              <Text fontSize="sm" fontWeight={700} color="white" letterSpacing="-0.01em">
+              <Icon as={FaCalendarAlt} color="brand" />
+              <Text fontSize="sm" fontWeight={700} color="ink" letterSpacing="-0.01em">
                 Ringkasan Permintaan
               </Text>
             </Flex>
@@ -291,22 +290,22 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   align="baseline"
                   py={3}
                   borderBottom="1px solid"
-                  borderColor="rgba(255,255,255,0.1)"
+                  borderColor="line"
                   gap={4}
                 >
-                  <Text fontSize="sm" color="brandSoft" flexShrink={0}>{r.label}</Text>
-                  <Text fontSize="sm" fontWeight={600} color="white" textAlign="right" noOfLines={2}>
+                  <Text fontSize="sm" color="mute" flexShrink={0}>{r.label}</Text>
+                  <Text fontSize="sm" fontWeight={600} color="ink" textAlign="right" noOfLines={2}>
                     {r.nilai}
                   </Text>
                 </Flex>
               ))}
             </Box>
 
-            <Box mt={7} bg="rgba(255,255,255,0.05)" borderRadius="md" p={5}>
-              <Text fontSize="2xs" color="brandSoft" textTransform="uppercase" letterSpacing="0.1em">
+            <Box mt={7} bg="canvas" borderRadius="md" p={5}>
+              <Text fontSize="2xs" color="brandDark" textTransform="uppercase" letterSpacing="0.1em">
                 Estimasi
               </Text>
-              <Text fontSize="sm" color="white" mt={2} lineHeight="1.7">
+              <Text fontSize="sm" color="slate" mt={2} lineHeight="1.7">
                 {jumlahHari
                   ? `Durasi sewa ${jumlahHari} hari. Harga final dikonfirmasi admin sesuai kendaraan dan tanggal yang dipilih.`
                   : 'Lengkapi tanggal untuk melihat estimasi durasi sewa.'}
@@ -314,10 +313,10 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
             </Box>
 
             <Flex mt={5} gap={2} align="flex-start">
-              <Badge bg="rgba(255,255,255,0.12)" color="brandSoft" fontSize="3xs" flexShrink={0}>
+              <Badge bg="brandPale" color="brandDark" fontSize="3xs" flexShrink={0}>
                 Inquiry
               </Badge>
-              <Text fontSize="2xs" color="brandSoft" lineHeight="1.7">
+              <Text fontSize="2xs" color="slate" lineHeight="1.7">
                 Belum ada pembayaran atau penguncian unit pada tahap ini.
               </Text>
             </Flex>

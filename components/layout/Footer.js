@@ -15,7 +15,7 @@ const NAVIGASI = [
 
 export default function Footer() {
   return (
-    <Box as="footer" bg="deep" color="white" pt={{ base: 16, md: 20 }} pb={10} borderTop="1px solid" borderColor="rgba(255,255,255,0.08)">
+    <Box as="footer" bg="pink" color="ink" pt={{ base: 16, md: 20 }} pb={10} borderTop="1px solid" borderColor="rgba(190,30,80,0.18)">
       <Container maxW="1240px">
         <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} spacing={{ base: 10, lg: 8 }}>
           {/* Brand */}
@@ -29,10 +29,10 @@ export default function Footer() {
               loading="lazy"
               decoding="async"
             />
-            <Text fontWeight={600} fontSize="sm" color="brandSoft">
+            <Text fontWeight={600} fontSize="sm" color="brandDark">
               {SITE.namaLegal}
             </Text>
-            <Text mt={3} fontSize="sm" color="brandSoft" opacity={0.85} lineHeight="1.8">
+            <Text mt={3} fontSize="sm" color="slate" lineHeight="1.8">
               {SITE.tagline}. Layanan rental mobil di Bandung untuk kebutuhan liburan,
               bisnis, dan keluarga.
             </Text>
@@ -40,7 +40,7 @@ export default function Footer() {
 
           {/* Kontak */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandDark" mb={5}>
               Kontak
             </Text>
             <Stack spacing={4}>
@@ -51,9 +51,9 @@ export default function Footer() {
                 display="flex"
                 alignItems="center"
                 gap={3}
-                _hover={{ textDecoration: 'none', opacity: 0.8 }}
+                _hover={{ textDecoration: 'none', color: 'brandDark' }}
               >
-                <Icon as={FaWhatsapp} color="brandSoft" />
+                <Icon as={FaWhatsapp} color="brandDark" />
                 <Text fontSize="sm">{SITE.whatsapp.tampil}</Text>
               </Link>
               <Link
@@ -63,25 +63,25 @@ export default function Footer() {
                 display="flex"
                 alignItems="center"
                 gap={3}
-                _hover={{ textDecoration: 'none', opacity: 0.8 }}
+                _hover={{ textDecoration: 'none', color: 'brandDark' }}
               >
-                <Icon as={FaInstagram} color="brandSoft" />
+                <Icon as={FaInstagram} color="brandDark" />
                 <Text fontSize="sm">{SITE.instagram.handle}</Text>
               </Link>
               <Flex align="flex-start" gap={3}>
-                <Icon as={FaMapMarkerAlt} color="brandSoft" mt="3px" />
-                <Text fontSize="sm" opacity={0.85} lineHeight="1.7">{SITE.alamat.teks}</Text>
+                <Icon as={FaMapMarkerAlt} color="brandDark" mt="3px" />
+                <Text fontSize="sm" opacity={1} lineHeight="1.7">{SITE.alamat.teks}</Text>
               </Flex>
               <Flex align="center" gap={3}>
-                <Icon as={FaClock} color="brandSoft" />
-                <Text fontSize="sm" opacity={0.85}>{SITE.jamOperasional.teks}</Text>
+                <Icon as={FaClock} color="brandDark" />
+                <Text fontSize="sm" opacity={1}>{SITE.jamOperasional.teks}</Text>
               </Flex>
             </Stack>
           </Box>
 
           {/* Navigasi */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandDark" mb={5}>
               Navigasi
             </Text>
             <Stack spacing={3}>
@@ -90,7 +90,7 @@ export default function Footer() {
                   key={t.h}
                   href={t.h}
                   fontSize="sm"
-                  opacity={0.8}
+                  opacity={1}
                   _hover={{ color: 'brandSoft', opacity: 1, textDecoration: 'none' }}
                 >
                   {t.l}
@@ -101,12 +101,12 @@ export default function Footer() {
 
           {/* Lokasi */}
           <Box>
-            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandSoft" mb={5}>
+            <Text fontSize="2xs" fontWeight={700} letterSpacing="0.16em" textTransform="uppercase" color="brandDark" mb={5}>
               Titik Penjemputan
             </Text>
             <Stack spacing={3}>
               {LOKASI.map((l) => (
-                <Text key={l.nama} fontSize="sm" opacity={0.8}>
+                <Text key={l.nama} fontSize="sm" opacity={1}>
                   {l.nama}
                 </Text>
               ))}
@@ -114,14 +114,14 @@ export default function Footer() {
           </Box>
         </SimpleGrid>
 
-        <Box borderTop="1px solid" borderColor="rgba(255,255,255,0.1)" mt={14} pt={8}>
+        <Box borderTop="1px solid" borderColor="rgba(190,30,80,0.18)" mt={14} pt={8}>
           <Flex
             direction={{ base: 'column', sm: 'row' }}
             justify="space-between"
             align="center"
             gap={4}
             fontSize="xs"
-            opacity={0.6}
+            opacity={0.85}
           >
             <Text>
               © {new Date().getFullYear()} {SITE.namaLegal}. Seluruh hak cipta dilindungi.
