@@ -217,7 +217,11 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 />
                 <FormErrorMessage>{error.selesai}</FormErrorMessage>
               </FormControl>
+            </SimpleGrid>
 
+            {/* Lokasi penjemputan & catatan sengaja dibuat baris tersendiri
+                agar tidak berdesakan dengan field lain dan lebih mudah diisi. */}
+            <SimpleGrid columns={1} spacing={6} mt={6}>
               <FormControl>
                 <FormLabel fontSize="sm" fontWeight={600} color="ink">Lokasi penjemputan</FormLabel>
                 <Select
@@ -225,7 +229,7 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                   size="lg" bg="canvas" borderColor="line"
                   _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 >
-                  {LOKASI.map((l) => <option key={l.nama} value={l.nama}>{l.nama}</option>)}
+                  {LOKASI.map((l) => <option key={l.nama} value={l.nama}>{l.nama} — {l.kota}</option>)}
                   <option value="Lokasi lain (konfirmasi ke admin)">Lokasi lain (konfirmasi ke admin)</option>
                 </Select>
               </FormControl>
@@ -235,7 +239,8 @@ export default function BookingForm({ kendaraanTerpilih, onGantiKendaraan }) {
                 <Textarea
                   name="catatan" value={form.catatan} onChange={ubah}
                   placeholder="Contoh: perjalanan ke Lembang, berangkat pagi"
-                  rows={1} size="lg" bg="canvas" borderColor="line"
+                  rows={3} size="lg" bg="canvas" borderColor="line"
+                  resize="vertical"
                   _focus={{ borderColor: 'brand', boxShadow: '0 0 0 3px rgba(190,30,80,0.16)' }}
                 />
               </FormControl>
