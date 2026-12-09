@@ -77,11 +77,18 @@ export const KEYAKINAN = [
 ];
 
 /** Titik penjemputan — dari posting Instagram 22 Mei 2026. */
+/**
+ * Titik penjemputan.
+ * Sumber: poster resmi "FIND US — OUR LOCATION" + post Instagram 22 Mei 2026.
+ *
+ * CATATAN: Alam Asri Residence berada di KOTA CIMAHI, bukan Bandung.
+ * Ini pernah keliru tertulis tanpa kota — dikoreksi dari poster resmi.
+ */
 export const LOKASI = [
-  { nama: 'Gateway Pasteur', keterangan: 'Kawasan Pasteur', status: 'terverifikasi' },
-  { nama: 'Alam Asri', keterangan: 'Residence', status: 'terverifikasi' },
-  { nama: 'Apartemen Greko', keterangan: 'Malabar, Lengkong', status: 'terverifikasi' },
-  { nama: 'Piset Square', keterangan: 'Bandung', status: 'terverifikasi' },
+  { nama: 'Gateway Pasteur', kota: 'Kota Bandung', keterangan: 'Kawasan Pasteur', status: 'terverifikasi' },
+  { nama: 'Alam Asri Residence', kota: 'Kota Cimahi', keterangan: 'No 32A', status: 'terverifikasi' },
+  { nama: 'Apartemen Greko', kota: 'Kota Bandung', keterangan: 'Malabar, Lengkong', status: 'terverifikasi' },
+  { nama: 'Piset Square', kota: 'Kota Bandung', keterangan: 'Bandung', status: 'terverifikasi' },
 ];
 
 /**

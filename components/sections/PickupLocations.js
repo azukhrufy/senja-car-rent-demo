@@ -53,7 +53,10 @@ export default function PickupLocations() {
               <Heading as="h3" fontSize="md" fontWeight={700} letterSpacing="-0.015em" color="ink">
                 {l.nama}
               </Heading>
-              <Text fontSize="sm" color="mute" mt={1.5}>{l.keterangan}</Text>
+              <Text fontSize="sm" color="brand" fontWeight={600} mt={1.5}>
+                {l.kota}
+              </Text>
+              <Text fontSize="xs" color="mute" mt={0.5}>{l.keterangan}</Text>
             </Box>
           ))}
         </SimpleGrid>
